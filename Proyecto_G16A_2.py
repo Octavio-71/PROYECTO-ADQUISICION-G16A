@@ -5,9 +5,9 @@ import plotly.express as px
 from IPython.display import display
 
 #De los archivos Excel creados en el Bloque 1, extraemos la información para crear los dataframes con los que vamos a trabajar.
-partidos = pd.read_excel("C:\\Users\\usuario\\Documents\\SEGUNDO\\ADQUISICIÓN\\TRABAJO ADQUISICION\\partidosWC26.xlsx")
-eventos = pd.read_excel("C:\\Users\\usuario\\Documents\\SEGUNDO\\ADQUISICIÓN\\TRABAJO ADQUISICION\\eventosWC26.xlsx")
-jugadores = pd.read_excel("C:\\Users\\usuario\\Documents\\SEGUNDO\\ADQUISICIÓN\\TRABAJO ADQUISICION\\jugadoresWC2026.xlsx")
+partidos = pd.read_excel("partidosWC26.xlsx")
+eventos = pd.read_excel("eventosWC26.xlsx")
+jugadores = pd.read_excel("jugadoresWC2026.xlsx")
 
 #Análisis 1
 reducido = partidos[["index_partido", "seleccion_local", "seleccion_visitante"]].set_index("index_partido")
